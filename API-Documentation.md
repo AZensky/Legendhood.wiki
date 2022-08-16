@@ -647,4 +647,53 @@ Returns all portfolio transactions of a user, specified by its id
     }
     ```
 
+## Buy a Stock as a User specified by user id
+
+User buys a stock and the stock is added to the user's portfolio.
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL: /api/portfolio/:userId/stocks
+   - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "userId": 1,
+      "stockId": 1,
+      "symbol": "AAPL",
+      "shares": 2,
+      "price": 170
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id": 1,
+      "stockId": 1,
+      "symbol": "AAPL",
+      "shares": 2,
+      "price": 170
+    }
+    ```
+
+- Error response: Insufficient Funds
+
+    ```json
+    {
+      "message": "Insufficient funds",
+      "statusCode": 404
+    }
+    ```
+
 
