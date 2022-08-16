@@ -138,6 +138,32 @@ information.
     }
     ```
 
+## Log Out a User
+
+Logs out the current user
+
+- Require Authentication: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/session
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully logged out"
+    }
+    ```
+
 ## Sign Up a User
 
 Creates a new user, logs them in as the current user, and returns the current
@@ -647,7 +673,7 @@ Returns all portfolio transactions of a user, specified by its id
     }
     ```
 
-## Buy a Stock as a User specified by user id
+## Purchase a Stock
 
 User buys a stock and the stock is added to the user's portfolio.
 
@@ -701,4 +727,42 @@ User buys a stock and the stock is added to the user's portfolio.
     }
     ```
 
+## Sell a Stock
 
+User sells a stock and the stock is removed from the users portfolio.
+
+- Require Authentication: true
+- Request
+
+  - Method: DELETE
+  - URL: /api/portfolio/:userId/stocks/:stockId
+   - Headers:
+    - Content-Type: application/json
+    - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully sold stock"
+    }
+    ```
+
+- Error response: Couldn't find a Stock with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Stock couldn't be found",
+      "statusCode": 404
+    }
+    ```
