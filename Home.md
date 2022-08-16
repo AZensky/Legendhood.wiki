@@ -1,4 +1,4 @@
-RobinhoodClone Design Documents
+## RobinhoodClone Design Documents
 
 - [API Routes](https://github.com/AZensky/RobinhoodClone/wiki/API-Documentation)
 - [Database Schema](https://github.com/AZensky/RobinhoodClone/wiki/Database-Schema)
