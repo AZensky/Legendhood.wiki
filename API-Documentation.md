@@ -247,6 +247,7 @@ Return all the watchlists.
           "name": "Healthcare",
           "userId": 1
         }
+      ]
     }
     ```
 
@@ -458,6 +459,7 @@ Returns the stocks of a watchlist specified by its id
           "symbol": "APPL",
           "watchlistId": 1
         }
+      ]
     }
     ```
 
@@ -581,7 +583,7 @@ Delete a stock from a watchlist specified by id.
 
     ```json
     {
-      "message": "Watchlsit does not contain this stock",
+      "message": "Watchlist does not contain this stock",
       "statusCode": 404
     }
     ```
