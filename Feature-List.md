@@ -9,7 +9,7 @@ Below is a list of features included within this application:
 -	only logged in users can create their own watchlists, edit watchlists that they have created, and delete watchlists that they have created.
 -	Users can logout using the dropdown on their account link in the navbar.
 
-## Asset/Stock Details
+## Dashboard/Portfolio
 -	Upon login, users will be presented with their main dashboard containing the following rendered information:
     -	Portfolio trends shown as a graph. This will detail the current portfolio value and its history.
     -	Current user’s buying power
