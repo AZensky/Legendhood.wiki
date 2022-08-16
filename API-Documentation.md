@@ -689,6 +689,11 @@ User buys a stock and the stock is added to the user's portfolio.
 
 - Error response: Insufficient Funds
 
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
     ```json
     {
       "message": "Insufficient funds",
