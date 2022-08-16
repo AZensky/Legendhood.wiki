@@ -749,7 +749,8 @@ User sells a stock and the stock is removed from the users portfolio.
 
     ```json
     {
-      "message": "Successfully sold stock"
+      "message": "Successfully sold stock",
+      "statusCode": 200
     }
     ```
 
