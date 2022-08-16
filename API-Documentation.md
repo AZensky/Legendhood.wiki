@@ -601,3 +601,50 @@ Delete a stock from a watchlist specified by id.
       "statusCode": 403
     }
     ```
+
+## Get a Users Portfolio specified by User Id
+
+Returns all portfolio transactions of a user, specified by its id
+
+- Require Authentication: true
+- Request
+
+  - Method: GET
+  - URL: /api/portfolio/:userId
+  - Body: none
+
+    ```json
+    {
+      "Transactions": [
+        {
+          "id": 1,
+          "stockId": 1,
+          "symbol": "AAPL",
+          "quantity": 3,
+          "owner_id": 1,
+       },
+       {
+          "id": 1,
+          "stockId": 1,
+          "symbol": "AAPL",
+          "quantity": 3,
+          "owner_id": 1,
+       }
+     ]
+    }
+    ```
+- Error response: Couldn't find a User with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "User couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
