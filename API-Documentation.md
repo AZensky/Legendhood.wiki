@@ -581,12 +581,12 @@ Delete a stock from a watchlist specified by id.
     - Content-Type: application/json
     - Body:
 
-    ```json
-    {
-      "message": "Watchlist does not contain this stock",
-      "statusCode": 404
-    }
-    ```
+      ```json
+      {
+        "message": "Watchlist does not contain this stock",
+        "statusCode": 404
+      }
+      ```
 
 - Error response: Only the creator of a watchlist may remove a stock
 
