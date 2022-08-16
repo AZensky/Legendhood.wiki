@@ -579,7 +579,7 @@ Delete a stock from a watchlist specified by id.
  - Status Code: 404
   - Headers:
     - Content-Type: application/json
-  - Body:
+    - Body:
 
     ```json
     {
