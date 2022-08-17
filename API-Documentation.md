@@ -160,7 +160,8 @@ Logs out the current user
 
     ```json
     {
-      "message": "Successfully logged out"
+      "message": "Successfully logged out",
+      "statusCode": 200
     }
     ```
 
