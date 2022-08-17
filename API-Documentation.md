@@ -278,30 +278,6 @@ Return all the watchlists.
     }
     ```
 
-## Get details of a Watchlist from an id
-
-Returns the details of a watchlist specified by its id
-
-- Require Authentication: true
-= Request
-
-- Method: GET
-  - URL: /api/watchlists/:watchlistId
-  - Body: none
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "id": 1,
-    }
-    ```
-
 ## Create a Watchlist
 
 Creates and returns a new watchlist.
