@@ -138,3 +138,16 @@
   * When I'm on the `/stocks/:symbol` page:
     * I can click the "Remove from list" button to remove the asset from a list i have previously created and added the asset to.
       * So that I can stop watching assets that no longer interest me.
+
+## Stock/Asset Search
+
+### Searching
+
+* As a user, I want to be able to search for stocks using the search bar.
+  * When I'm on any page besides the landing page, login page, and signup page:
+    * I would like to be able to enter a search query in the search bar.
+    * I would like the search bar to display the stocks that match the input I am typing.
+  * When I enter invalid data on the search bar:
+    * I would like the website to inform me that there are no stacks that match the input.
+  *When I enter valid data on the search bar:
+    * I would like to be able to navigate to a stock details page that matches my input.
