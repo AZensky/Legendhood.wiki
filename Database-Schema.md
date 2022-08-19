@@ -1,1 +1,1 @@
-![RobinhoodDatabase](https://user-images.githubusercontent.com/95510710/184996871-87d8f672-8a32-46a4-ac94-112e5218504f.png)
+![RobinhoodDB](https://user-images.githubusercontent.com/95510710/185655990-5a61d52e-a2d1-49c3-b61d-98a322411d23.png)
