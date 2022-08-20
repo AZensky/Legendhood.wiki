@@ -747,7 +747,7 @@ User sells a stock and the stock is removed from the users portfolio.
 
 - Error response: Quantity being sold is greater than quantity owned
 
- - Status Code: 400
+  - Status Code: 400
   - Headers:
     - Content-Type: application/json
   - Body:
