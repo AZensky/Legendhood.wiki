@@ -731,16 +731,30 @@ User sells a stock and the stock is removed from the users portfolio.
     }
     ```
 
-- Error response: Couldn't find a Stock with the specified symbol
+- Error response: Couldn't find a Stock with the specified symbol that the user owns.
 
-  - Status Code: 404
+  - Status Code: 400
   - Headers:
     - Content-Type: application/json
   - Body:
 
     ```json
     {
-      "message": "Stock couldn't be found",
+      "message": "You do not own this stock",
+      "statusCode": 400
+    }
+    ```
+
+- Error response: Quantity being sold is greater than quantity owned
+
+ - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "You can not sell more stock than you own", 
       "statusCode": 400
     }
     ```
