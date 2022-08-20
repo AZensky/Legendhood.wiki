@@ -458,7 +458,6 @@ Returns the stocks of a watchlist specified by its id
       "Stocks": [
         {
           "id": 1,
-          "stockId": 2,
           "symbol": "APPL",
           "watchlistId": 1
         }
@@ -480,9 +479,9 @@ Returns the stocks of a watchlist specified by its id
     }
     ```
 
-## Add a Stock to a Watchlist specified by id
+## Add a Stock to a Watchlist specified by symbol
 
-Add a stock to a watchlist specified by id. 
+Add a stock to a watchlist specified by symbol. 
 
 - Require Authentication: true
 - Request
@@ -502,7 +501,6 @@ Add a stock to a watchlist specified by id.
 
     ```json
     {
-      "stockId": 1,
       "symbol": "AAPL",
       "watchlistId": 1
     }
@@ -545,7 +543,7 @@ Delete a stock from a watchlist specified by id.
 - Request
 
   - Method: DELETE
-  - URL: /api/watchlist/:watchlistId/stocks/:stockId
+  - URL: /api/watchlist/:watchlistId/stocks/:symbol
   - Headers:
     - Content-Type: application/json
   - Body: none
@@ -666,9 +664,8 @@ User buys a stock and the stock is added to the user's portfolio.
     ```json
     {
       "userId": 1,
-      "stockId": 1,
       "symbol": "AAPL",
-      "shares": 2,
+      "quantity": 2,
       "price": 170
     }
     ```
@@ -683,9 +680,8 @@ User buys a stock and the stock is added to the user's portfolio.
     ```json
     {
       "id": 1,
-      "stockId": 1,
       "symbol": "AAPL",
-      "shares": 2,
+      "quantity": 2,
       "price": 170
     }
     ```
