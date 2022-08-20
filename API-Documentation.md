@@ -712,7 +712,7 @@ User sells a stock and the stock is removed from the users portfolio.
 - Request
 
   - Method: DELETE
-  - URL: /api/portfolio/:userId/stocks/:stockId
+  - URL: /api/portfolio/:userId/stocks/:symbol
    - Headers:
     - Content-Type: application/json
     - Body: none
@@ -731,7 +731,7 @@ User sells a stock and the stock is removed from the users portfolio.
     }
     ```
 
-- Error response: Couldn't find a Stock with the specified id
+- Error response: Couldn't find a Stock with the specified symbol
 
   - Status Code: 404
   - Headers:
@@ -741,6 +741,6 @@ User sells a stock and the stock is removed from the users portfolio.
     ```json
     {
       "message": "Stock couldn't be found",
-      "statusCode": 404
+      "statusCode": 400
     }
     ```
