@@ -618,21 +618,21 @@ Returns all portfolio transactions of a user, specified by its id
 
     ```json
     {
-      "Transactions": [
+      "Assets": [
         {
           "id": 1,
-          "stockId": 1,
+          "quantityOwned": 10,
           "symbol": "AAPL",
-          "quantity": 3,
-          "owner_id": 1,
+          "totalPurchasePrice": 560.7,
+          "userId": 1
        },
        {
-          "id": 1,
-          "stockId": 1,
-          "symbol": "AAPL",
-          "quantity": 3,
-          "owner_id": 1,
-       }
+          "id": 2,
+          "quantityOwned": 70,
+          "symbol": "BOX",
+          "totalPurchasePrice": 1334.2,
+          "userId": 1
+       },
      ]
     }
     ```
