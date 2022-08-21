@@ -501,8 +501,7 @@ Add a stock to a watchlist specified by symbol.
 
     ```json
     {
-      "symbol": "AAPL",
-      "watchlistId": 1
+      "symbol": "AAPL"
     }
     ```
 
