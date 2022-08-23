@@ -1,4 +1,4 @@
-# Group 1 Features List – Robinhood Clone
+# Features List – Robinhood Clone
 
 Below is a list of features included within this application:
 
