@@ -200,7 +200,7 @@ user's information.
       "id": 1,
       "firstName": "Demo",
       "lastName": "Demo",
-      "email": "demo@aa.io,
+      "email": "demo@aa.io",
       "buyingPower": 0,
       "token": ""
     }
