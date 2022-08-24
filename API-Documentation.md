@@ -62,7 +62,7 @@ Returns the information about the current user that is logged in.
       "id": 1,
       "firstName": "Demo",
       "lastName": "Demo",
-      "email": "demo@aa.io,
+      "email": "demo@aa.io",
       "buyingPower": 1000000.00
     }
     ```
