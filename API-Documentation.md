@@ -60,10 +60,10 @@ Returns the information about the current user that is logged in.
     ```json
     {
       "id": 1,
-      "firstName": "John",
-      "lastName": "Smith",
-      "email": "john.smith@gmail.com",
-      "buyingPower": 0
+      "firstName": "Demo",
+      "lastName": "Demo",
+      "email": "demo@aa.io,
+      "buyingPower": 1000000.00
     }
     ```
 
@@ -83,7 +83,7 @@ information.
 
     ```json
     {
-      "email": "demo@user.io",
+      "email": "demo@aa.io",
       "password": "password"
     }
     ```
@@ -99,9 +99,9 @@ information.
     {
       "id": 1,
       "firstName": "Demo",
-      "lastName": "User1",
-      "email": "demo@user.io",
-      "buyingPower": 0,
+      "lastName": "Demo",
+      "email": "demo@aa.io",
+      "buyingPower": 1000000.00,
       "token": ""
     }
     ```
@@ -181,10 +181,10 @@ user's information.
 
     ```json
     {
-      "firstName": "John",
-      "lastName": "Smith",
-      "email": "john.smith@gmail.com",
-      "password": "secret password"
+      "firstName": "Demo",
+      "lastName": "Demo",
+      "email": "demo@aa.io",
+      "password": "password"
     }
     ```
 
@@ -198,9 +198,9 @@ user's information.
     ```json
     {
       "id": 1,
-      "firstName": "John",
-      "lastName": "Smith",
-      "email": "john.smith@gmail.com",
+      "firstName": "Demo",
+      "lastName": "Demo",
+      "email": "demo@aa.io,
       "buyingPower": 0,
       "token": ""
     }
@@ -443,7 +443,7 @@ Returns the stocks of a watchlist specified by its id
 - Request
 
   - Method: GET
-  - URL: /api/watchlist/:watchlistId/stocks
+  - URL: /api/watchlist/:watchlistId
   - Body: none
 
 - Successful Response: If you ARE the creator of the watchlist, show all stocks of the watchlist.
